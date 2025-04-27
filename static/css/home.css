@@ -1,0 +1,620 @@
+    *{
+        padding: 0px;
+        margin: 0px;
+    }
+    body{
+        width: 100%;
+        height: 100%;
+        position: relative;
+        display: flex;
+        justify-content: center;
+    }
+    a{
+        text-decoration: none;
+    }
+    .top{
+        width: 2000px;
+        height: 40px;
+        background-color: #0a0a0a;
+        display: flex;
+        position: relative;
+        opacity: 70%;
+    }
+    .top .status-right{
+        width: 50px;
+        height: 15px;
+        display: flex;
+        position: absolute;
+        right: 240px;
+        top: 10px;
+
+        font-size: 15px;
+        color: #2b3539;
+    }
+    .top .status-left{
+        width: 50px;
+        height: 15px;
+        display: flex;
+        position: absolute;
+        right: 280px;
+        top: 10px;
+        font-size: 15px;
+        color: #2b3539;
+    }
+    .top .shopping-cat{
+        width: 50px;
+        height: 15px;
+        display: flex;
+        position: absolute;
+        right: 200px;
+        top: 10px;
+        font-size: 15px;
+        color: #2b3539;
+    }
+    .top .home{
+        width: 50px;
+        height: 15px;
+        display: flex;
+        position: absolute;
+        left: 650px;
+        top: 10px;
+        font-size: 15px;
+        color: #2b3539;
+    }
+    .top .service{
+        width: 50px;
+        height: 15px;
+        display: flex;
+        position: absolute;
+        left: 700px;
+        top: 10px;
+        font-size: 15px;
+        color: #2b3539;
+    }
+    .top .notification{
+        width: 60px;
+        height: 15px;
+        display: flex;
+        position: absolute;
+        left: 750px;
+        top: 10px;
+        font-size: 15px;
+        color: #2b3539;
+    }
+    .top .short{
+        width: 60px;
+        height: 15px;
+        display: flex;
+        position: absolute;
+        left: 840px;
+        top: 10px;
+        font-size: 15px;
+        color: #2b3539;
+    }
+    .top .mall{
+        width: 90px;
+        height: 15px;
+        display: flex;
+        position: absolute;
+        left: 500px;
+        top: 10px;
+        font-size: 15px;
+        color: #2b3539;
+    }
+    .top a:hover{
+        color: white;
+    }
+    .top span{
+        display: flex;
+        position: absolute;
+        right: 292.5px;
+        top: 10px;
+        font-size: 15px;
+        color: #2b3539;
+    }
+    div{
+        white-space: nowrap;
+    }
+    .top-title{
+        z-index: 9999;
+        position:absolute;
+        width: 1300px;
+        height: 100px;
+        display: flex;
+        margin-left: 325px;
+        /*background-color: orangered;*/
+    }
+    .top-title .title-but  .search{
+        display: flex;
+        margin: 9px;
+    }
+    .top-title .title-but:hover{
+        background-color: orangered;
+
+    }
+    .top-title .title-but{
+          background-image: url("../img/sousuo.png");
+          background-size: 50px 35px;
+      }
+    .ul-title{
+        width: 600px;
+        height: 50px;
+        display: flex;
+        margin: 25px;
+        margin-left: 200px;
+        padding-left: 40px;
+        line-height: 50px;
+    }
+    .mobile-phone{
+        flex: 0.5px;
+    }
+    .mobile-phone p{
+         font-size: 20px;
+    }
+    .mobile-phone p:hover{
+         color: orangered;
+    }
+    .li-title{
+        flex: 2px;
+    }
+     .top-title .ul-title .li-title p{
+        font-size: 20px;
+    }
+    .top-title .ul-title .li-title p:hover{
+        color: orangered;
+    }
+    .top-title input{
+        border: 1px solid #2b3539;
+        outline: none;
+        margin-left: 30px;
+        margin-top: 30px;
+        display: flex;
+        width: 200px;
+        height: 35px;
+    }
+    /*title*/
+    .title-form .title-but{
+        border: 1px solid #2b3539;;
+        outline: none;
+        margin-top: -37px;
+        margin-left: 231px;
+        display: flex;
+        background-color: white;
+        width: 50px;
+        height: 37px;
+    }
+    .title-cont{
+        display: none;
+        margin-left: 30px;
+        width: 250px;
+        height: 150px;
+        border: 1px solid orangered;
+        border-top: none;
+
+
+    }
+    .title-content:focus + .title-but{
+        border: 1px solid orangered;
+    }
+    .title-content:focus{
+        border: 1px solid orangered;
+    }
+    .title-but1{
+        display: flex;
+        border: none;
+        width: 250px;
+        height: 30px;
+        background-color: white;
+
+    }
+    .title-but1 a{
+        opacity: 100%;
+        margin: 5px;
+        margin-left: 10px;
+        color: black;
+    }
+    .title-but2{
+        display: flex;
+        position: absolute;
+        /*top: 136px;*/
+        margin-top: 0px;
+        width: 250px;
+        height: 30px;
+        background-color: white;
+        border: 1px  none #2b3539;
+    }
+    .title-but2 a{
+        margin: 5px;
+        margin-left: 10px;
+    }
+    .title-but3{
+        display: flex;
+        position: absolute;
+        /*top: 166px;*/
+        margin-top: 30px;
+        background-color: white;
+        border: 1px  none #2b3539;
+        width: 250px;
+        height: 30px;
+    }
+    .title-but3 a{
+        margin: 5px;
+        margin-left: 10px;
+    }
+    .title-but4{
+        display: flex;
+        position: absolute;
+        margin-top: 60px;
+        background-color: white;
+        border: 1px  none #2b3539;
+        width: 250px;
+        height: 30px;
+    }
+    .title-but4 a{
+        margin: 5px;
+        margin-left: 10px;
+    }
+    .title-but5{
+        display: flex;
+        position: absolute;
+        margin-top: 90px;
+        background-color: white;
+        border: 1px  none #2b3539;
+        width: 250px;
+        height: 30px;
+    }
+    .title-but5 a{
+        margin: 5px;
+        margin-left: 10px;
+    }
+    .title-but1:hover{
+        /*opacity: 10%;*/
+        background-color: rgba(140, 136, 136, 0.4);
+    }
+    .title-but2:hover{
+        /*opacity: 10%;*/
+        background-color: rgba(140, 136, 136, 0.4);
+    }
+    .title-but3:hover{
+        /*opacity: 10%;*/
+        background-color: rgba(140, 136, 136, 0.4);
+    }
+    .title-but4:hover{
+        /*opacity: 10%;*/
+        background-color: rgba(140, 136, 136, 0.4);
+    }
+    .title-but5:hover{
+        /*opacity: 10%;*/
+        background-color: rgba(140, 136, 136, 0.7);
+    }
+    .title-phone{
+        /*display: flex;*/
+        margin-left: -300px;
+        border-top: 1px solid #6e7b8b;
+
+        height: 240px;
+        display: none;
+        width: 1300px;
+        background-color: white;
+    }
+    .sj1{
+        display: flex;
+        width: 200px;
+        outline: none;
+        border: none;
+        height: 150px;
+        margin-left: 200px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-color: transparent;
+        background-image:url("../img/img_1.jpg") ;
+    }
+    .sj-name{
+        display: flex;
+        margin-top: 160px;
+        margin-left: 10px;
+    }
+    .sj-price{
+        display: flex;
+        margin-top: 190px;
+        margin-left: -115px;
+        color: orangered;
+    }
+    .sj2{
+        display: flex;
+        width: 200px;
+        height: 150px;
+        margin-left: 450px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_2.jpg") ;
+    }
+    .sj3{
+        display: flex;
+        width: 200px;
+        height: 150px;
+        margin-left: 700px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_3.jpeg") ;
+    }
+    .sj4{
+        display: flex;
+        width: 200px;
+        height: 150px;
+        margin-left: 950px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_4.jpg") ;
+    }
+    .ul-title .li-title:hover >.title-phone{
+        display: block;
+    }
+    .title-television{
+        /*display: flex;*/
+        margin-left: -450px;
+        border-top: 1px solid #6e7b8b;
+        height: 240px;
+        display: none;
+        width: 1300px;
+        background-color: white;
+
+    }
+    .ts1{
+        display: flex;
+        width: 180px;
+        height: 150px;
+        margin-left: 200px;
+        background-size: 200px 150px;
+        background-image:url("../img/img_7.jpg") ;
+    }
+    .ts-name{
+        display: flex;
+        margin-top: 160px;
+        /*margin-left: 50px;*/
+    }
+    .ts-name1{
+        display: flex;
+        margin-top: 160px;
+        margin-left: 50px;
+    }
+    .ts-price{
+        display: flex;
+        margin-top: 190px;
+        margin-left: -130px;
+        color: orangered;
+    }
+    .ts-prices1{
+        display: flex;
+        margin-top: 190px;
+        margin-left: -160px;
+        color: orangered;
+    }
+     .ts-price2{
+        display: flex;
+        margin-top: 190px;
+        margin-left: -88px;
+        color: orangered;
+    }
+    .ts-prices{
+        display: flex;
+        margin-top: 190px;
+        margin-left: -55px;
+        color: orangered;
+    }
+    .ts2{
+        display: flex;
+        width: 180px;
+        height: 150px;
+        margin-left: 450px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_5.jpg") ;
+    }
+    .ts3{
+        display: flex;
+        width: 200px;
+        height: 150px;
+        margin-left: 700px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_6.jpg") ;
+    }
+    .ts4{
+        display: flex;
+        width: 200px;
+        height: 150px;
+        margin-left: 950px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_8.jpg") ;
+    }
+    .ul-title .li-title:hover >.title-television{
+        display: block;
+    }
+    .title-notebook{
+        /*display: flex;*/
+        margin-left: -650px;
+        border-top: 1px solid #6e7b8b;
+        height: 240px;
+        display: none;
+        width: 1300px;
+        background-color: white;
+    }
+    .ntk1{
+        display: flex;
+        width: 180px;
+        height: 150px;
+        margin-left: 200px;
+        background-size: 200px 150px;
+        background-image:url("../img/img_9.jpg") ;
+    }
+    .ntk-name{
+        display: flex;
+        margin-top: 160px;
+        margin-left: 35px;
+    }
+    .ntk-price{
+        display: flex;
+        margin-top: 190px;
+        margin-left: -115px;
+        color: orangered;
+    }
+    .ntk-prices{
+        display: flex;
+        margin-top: 190px;
+        margin-left: -125px;
+        color: orangered;
+    }
+    .ntk2{
+        display: flex;
+        width: 180px;
+        height: 150px;
+        margin-left: 450px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_10.jpeg") ;
+    }
+    .ntk3{
+        display: flex;
+        width: 180px;
+        height: 150px;
+        margin-left: 700px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_11.jpg") ;
+    }
+    .ntk-price1{
+        display: flex;
+        margin-top: 190px;
+        margin-left: -120px;
+        color: orangered;
+    }
+    .ntk4{
+        display: flex;
+        width: 180px;
+        height: 150px;
+        margin-left: 950px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_12.jpg") ;
+    }
+    .ul-title .li-title:hover >.title-notebook{
+        display: block;
+    }
+
+    .title-router{
+        /*display: flex;*/
+        margin-left: -650px;
+        border-top: 1px solid #6e7b8b;
+        height: 245px;
+        display: none;
+        width: 1300px;
+        background-color: white;
+    }
+    .router1{
+        display: flex;
+        width: 180px;
+        height: 150px;
+        margin-left: 200px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_13.jpeg") ;
+    }
+    .router-name{
+        display: flex;
+        margin-top: 155px;
+        margin-left: 50px;
+    }
+    .router-name1{
+        display: flex;
+        margin-top: 140px;
+        margin-left: 60px;
+    }
+    .router-price{
+        display: flex;
+        margin-top: 180px;
+        margin-left: -80px;
+        color: orangered;
+    }
+    .router-price2{
+        display: flex;
+        margin-top: 170px;
+        margin-left: -65px;
+        color: orangered;
+    }
+    .router-prices{
+        display: flex;
+        margin-top: 185px;
+        margin-left: -60px;
+        color: orangered;
+    }
+    .router2{
+        display: flex;
+        width: 180px;
+        height: 150px;
+        margin-left: 450px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_14.jpeg") ;
+    }
+    .router3{
+        display: flex;
+        width: 180px;
+        height: 150px;
+        margin-left: 700px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_15.jpg") ;
+    }
+    .router-price1{
+        display: flex;
+        margin-top: 185px;
+        margin-left: -75px;
+        color: orangered;
+    }
+    .router4{
+        display: flex;
+        width: 180px;
+        height: 150px;
+        margin-left: 950px;
+        margin-top: -150px;
+        /*background-color: #6e7b8b;*/
+        background-size: 200px 150px;
+        background-image:url("../img/img_16.jpeg") ;
+    }
+    .ul-title .li-title:hover >.title-router{
+        display: block;
+    }
+    #li-television{
+        margin-left: 150px;
+    }
+    #title_notebooks{
+        margin-left:228px;
+    }
+    #title-router{
+        margin-left:-80px;
+    }
+    #title-center{
+         margin-left:50px;
+    }
+    .television{
+        margin-left: -100px;
+    }
+    .notebook{
+        margin-left: -225px;
+    }
+    .Service-center{
+        margin-left: -225px;
+    }

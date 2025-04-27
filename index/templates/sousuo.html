@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>主页</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/all_goods.css' %}">
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+    <link rel="stylesheet" href="{% static 'css/home_2.css' %}">
+    <link rel="stylesheet" href="{% static 'css/user.css' %}">
+</head>
+<style>
+
+.contents-zh{
+    display: flex;
+    width: 1050px;
+    height: 1050px;
+    flex-wrap: wrap;
+    /*background-color: saddlebrown;*/
+    margin-top: 30px;
+    margin-left: 450px;
+}
+.shopping-btu{
+    width: 350px;
+    height: 400px;
+    background-color: white;
+    outline: none;
+    border: 1px solid #888;
+    margin-top: 10px;
+
+}
+.shopping-btu:hover{
+    /*border: 1px solid #888;*/
+    box-shadow: 0 0 20px  #888 ;
+}
+.shopping{
+    width: 350px;
+    height: 350px;
+
+
+    /*background-color: saddlebrown;*/
+}
+.all-img{
+    display: flex;
+    margin-left: 70px;
+    margin-top: 20px;
+    width: 200px;
+    height: 200px;
+}
+.all-text{
+    margin-top: 10px;
+    font-size: 20px;
+}
+.all-text2{
+    margin-top: 10px;
+    font-size: 20px;
+    color: orangered;
+}
+.synthesis{
+    color: orangered;
+}
+
+.page1{
+    width: 200px;
+    height: 30px;
+    display: flex;
+    margin-left: 800px;
+    /*margin-top: px;*/
+    /*background-color: orangered;*/
+    font-size: 20px;
+    border: 1px solid #6e7b8b;
+}
+.user-xx{
+    width: 100px;
+    height: 30px;
+    display: none;
+    border: 1px solid #6e7b8b;
+    background-color: #6e7b8b;
+    margin-left: 1650px;
+    margin-top: 40px;
+}
+.reigs{
+    margin-left: 15px;
+}
+.text-sou{
+    display: flex;
+    margin-left: 450px;
+}
+</style>
+<body>
+<div class="main">
+<div class="top">
+    {%  if 'username' in request.session %}
+    <a class="status-left"  id="username">{{name}}</a>
+    {%else%}
+<!--    right-->
+    <a class="status-left" href="{% url 'login' %}">{{login}}</a><span>|</span><a class="status-right" href="{% url 'login' %}">{{register}}</a>
+    {% endif %}
+    <a class="shopping-cat" href="{% url 'gwc' %}">购物车({{num_gwc}})</a>
+<!--    left-->
+    <a class="mall" href="{% url 'home' %}">商城</a>
+    <a class="home" href="{% url 'home' %}">首页</a>
+    <a class="service" href="fankui">反馈</a>
+    <a class="notification" href="{% url 'fankui' %}">消息通知</a>
+    <a class="short" href="{% url 'All_goods' %}">全部商品</a>
+    <div class="user-xx" id="user">
+    <a class="reigs" href="{% url 'user' %}">更改信息</a>
+    <a class="reigs2" href="{% url 'user_out' %}">退出登录</a>
+    </div>
+</div>
+<div class="top-title">
+        <ul class="ul-title" type="none">
+        <li class="li-title">
+            <p class="mobile-phone" id="sj">农用拖拉机</p>
+                <div class="title-phone" id="title_sj">
+    <form method="post" action="/" class="title-form1z`">
+    {% csrf_token %}
+        <button  class="sj1" name="sj" type="submit" value="1204四轮拖拉机">
+            <p class="sj-name">1204四轮拖拉机</p><br>
+            <p class="sj-price">69800元起</p>
+        </button>
+        <button class="sj2" name="sj" type="submit" value="水旱款履带拖拉机">
+                <p class="sj-name">水旱款履带拖拉机</p><br>
+                <p class="sj-price">8000元起</p>
+        </button>
+        <button class="sj3" name="sj" type="submit" value="504四驱国四拖拉机">
+                <p class="sj-name">504四驱国四拖拉机</p><br>
+                <p class="sj-price">38800元起</p>
+        </button>
+        <button class="sj4" name="sj" type="submit" value="水旱两用履带旋耕机">
+                <p class="sj-name">水旱两用履带旋耕机</p><br>
+                <p class="sj-price">29800元起</p>
+        </button>
+
+    </form>
+    </div>
+        </li>
+        <li class="li-title" id="li-television">
+            <p class="television">植保机</p>
+            <div class="title-television">
+    <form method="post" action="/" class="title-form1z`">
+    {% csrf_token %}
+        <button class="ts1" type="submit" value="齿轮感应款打药机">
+            <p class="ts-name">齿轮感应款打药机</p><br>
+            <p class="ts-price">1990元起</p>
+        </button>
+        <button class="ts2" type="submit" value="手动气压喷壶消毒">
+                <p class="ts-name">手动气压喷壶消毒</p><br>
+                <p class="ts-price">7.18元起</p>
+        </button>
+        <button class="ts3" type="submit" value="手拉汽油170式收割机">
+                <p class="ts-name" >手拉汽油170式收割机</p><br>
+                <p class="ts-prices1">4800元起</p>
+        </button>
+        <button class="ts4" type="submit" value="农业无人机 ">
+                <p class="ts-name1">农业无人机</p><br>
+                <p class="ts-price2">3800元起</p>
+        </button>
+    </form>
+    </div>
+        </li>
+        <li class="li-title" id="title_notebooks"><p class="notebook" >果蔬机械</p>
+                    <div class="title-notebook" >
+    <form method="post" action="/" class="title-form1z`">
+    {% csrf_token %}
+        <button class="ntk1" type="submit" value="土豆红薯收获机">
+            <p class="ntk-name">土豆红薯收获机</p><br>
+            <p class="ntk-price">1000元起</p>
+        </button>
+        <button class="ntk2" type="submit" value="中药材切片机">
+                <p class="ntk-name">中药材切片机</p><br>
+                <p class="ntk-price1">300元起</p>
+        </button>
+        <button class="ntk3" type="submit" value="电动山杏去皮机">
+                <p class="ntk-name">电动山杏去皮机</p><br>
+                <p class="ntk-prices">1180元起</p>
+        </button>
+        <button class="ntk4" type="submit" value="切丝切丁切块机">
+                <p class="ntk-name">切丝切丁切块机</p><br>
+                <p class="ntk-price">3080元起</p>
+        </button>
+
+
+
+
+    </form>
+    </div>
+        </li>
+        <li class="li-title"><p class="router" id="title-router">农机配件</p>
+            <div class="title-router" >
+    <form method="post" action="/" class="title-form1z`">
+    {% csrf_token %}
+        <buttonb class="router1" type="submit" value="履带">
+            <p class="router-name1">履带</p><br>
+            <p class="router-price2">500元起</p>
+        </buttonb>
+        <button class="router2" type="submit" value="塑料水箱">
+                <p class="router-name">塑料水箱</p><br>
+                <p class="router-price1">278元起</p>
+        </button>
+        <button class="router3" type="submit" value="轴承座">
+                <p class="router-name">轴承座</p><br>
+                <p class="router-prices">13元起</p>
+        </button>
+        <button class="router4" type="submit" value="A型齿轮座">
+                <p class="router-name">A型齿轮座</p><br>
+                <p class="router-price">35元起</p>
+        </button>
+
+
+
+
+    </form>
+    </div>
+        </li>
+        <li class="li-title"><a href="{% url 'fwzx' %}"><p class="Service-center" id="title-center">服务中心</p></a></li>
+    </ul>
+    <form method="post" action="/" class="title-form">
+        {%csrf_token%}
+        <input type="text" name="content" class="title-content" placeholder="土鸡蛋" id="title_content">
+        <button type="submit" class="title-but" ><a class="search" ></a></button>
+        <div class="title-cont" id="title_cont">
+        <button type="submit" name="but1" class="title-but1" value="柑桔"><a class="renew" >柑桔</a></button>
+        <button type="submit" name="but1" class="title-but2" value="苹果"><a class="air_conditioners" >苹果</a></button>
+        <button type="submit" name="but1" class="title-but3" value="牛副产品"><a class="icebox">牛副产品</a></button>
+        <button type="submit" name="but1" class="title-but4" value="鸡"><a class="icebox">鸡</a></button>
+        <button type="submit" name="but1" class="title-but5" value="猪副产品"><a class="Washing_machine">猪副产品</a></button>
+        </div>
+    </form>
+</div>
+<div class="all-title">
+    <a class="Recommended" id="tj" href="{% url 'All_goods' %}">推荐</a><span class="jg">|</span><a class="synthesis" id="zh" href="{% url 'All_goodszh' %}">综合</a>
+    <hr class="title-hr">
+</div>
+
+<form action="/search/" method="post">
+    {% csrf_token %}
+<div class="contents-zh" id="sp_zh">
+    {% if sousuo_cont is None %}
+        <h1 class="text-sou">暂无此商品</h1>
+    {%else%}
+        {% for i in page_objs %}
+        <button class="shopping-btu" type="submit" name="spnc" value="{{i.name}}">
+            <div class="shopping">
+                <img src="../static/img/{{i.img}}" class="all-img">
+                <p class="all-text">{{i.name}}</p>
+                <p class="all-text2">{{i.Price}}</p>
+                <p class="all-text2">{{i.Merchant_platform}}</p>
+            </div>
+        </button>
+        {% endfor %}
+            <div class="page1">
+
+            {% if page_objs.has_previous %}
+            <a href="?page=1">&laquo;第一页</a>
+            <a href="?page={{page.obj.previous_page_number}}">&laquo;上一页</a>
+            {% endif %}
+            {% if page_objs.has_next %}
+            <a href="?page={{page_objs.next_page_number}}">&laquo;下一页</a>
+            <a href="?page={{page.obj.paginator.num_pages}}">&laquo;最后一页</a>
+            {% endif %}
+
+            </div>
+    {%endif%}
+</div>
+</form>
+<div class="bottom">
+    <div class="bottom-cont">
+        <a href="{%url 'home'%}" class="bottom-text1">首页</a><hr class="bottom-hr">
+        <a href="{%url 'guanyu' %}" class="bottom-text2">关于我们</a><hr class="bottom-hr">
+        <a href="{% url 'fwzx' %}" class="bottom-text3">服务</a>
+        <br>
+        <p class="bottom-title">© 2024 四叶草公司. All rights reserved.</p>
+        <P class="dh">电话:15575163603</P>
+        <p class="yx">邮箱:2719938237@qq.com</p>
+    </div>
+</div>
+</div>
+</body>
+<script type="text/javascript" src="{% static 'js/home.js' %}">
+</script>
+<script>
+let username = document.getElementById('username')
+let reigs = document.getElementById('user')
+reigs.onmouseleave = function (){
+         reigs.style.display = 'none';
+     }
+username.onclick = function (){
+    reigs.style.display='block'
+}
+</script>
+</html>

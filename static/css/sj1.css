@@ -1,0 +1,75 @@
+
+    .sj1-title{
+        width: 2010px;
+        height: 70px;
+        /*background-color: orangered;*/
+        display: flex;
+        margin-top: 100px;
+        border: 1px solid #6e7b8b;
+        box-shadow: 0 0 20px #8888;
+
+    }
+    .sj1_name{
+        font-size: 20px;
+        display: flex;
+        margin-top: 20px;
+        margin-left: 300px;
+    }
+    .sj_content{
+        width: 2010px;
+        height: 2010px;
+        display: flex;
+        margin-top: 40px;
+    }
+    .sj-img{
+        width: 350px;
+        height: 400px;
+        /*background-color: bisque;*/
+        margin-left: 400px;
+        background-size: 350px 400px;
+    }
+    .img_1{
+        width: 400px;
+        height: 400px;
+    }
+    .right{
+        width: 500px;
+        height: 600px;
+    }
+    .right-title{
+        display: flex;
+        margin-left: 150px;
+        font-size: 30px;
+    }
+    .right-js{
+        display: flex;
+        margin-top: 10px;
+        margin-left: 150px;
+        color: #6e7b8b;
+    }
+    .right-jg{
+        display: flex;
+        margin-top: 10px;
+        margin-left: 150px;
+        font-size: 20px;
+        color: orangered;
+    }
+    .zp1{
+        width: 80px;
+        height: 25px;
+        margin-top: 10px;
+        margin-left: 150px;
+        background-color: orangered;
+    }
+
+    .right-hr1{
+        width: 400px;
+        display: flex;
+        margin-top: 10px;
+        margin-left: 150px;
+        color: #6e7b8b;
+    }
+    .zp1-text{
+        margin-left: 15px;
+        color: white;
+    }

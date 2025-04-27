@@ -1,0 +1,63 @@
+    .sj1-btu3{
+        display: flex;
+        margin-top: -40px;
+        margin-left: 230px;
+        width: 40px;
+        height: 40px;
+        font-size: 50px;
+        background-color: transparent;
+        border: none;
+        box-shadow: none;
+
+    }
+    .sj1-btu3:hover{
+        color: orangered;
+    }
+    .sj1-btu1{
+        width: 200px;
+        height: 60px;
+        margin-top: 120px;
+        margin-left: -100px;
+        font-size: 20px;
+        color: white;
+        background-color: orangered;
+        outline: none;
+        border: none;
+    }
+    .sj1-btu1:hover{
+        opacity: 0.5;
+    }
+    .sj1-btu2{
+        display: flex;
+        margin-top: -160px;
+        margin-left: 140px;
+        width: 40px;
+        height: 40px;
+        background-color: transparent;
+        border: none;
+        box-shadow: none;
+
+    }
+        .sj1-btu2:hover{
+        color: orangered;
+    }
+    .sp_num{
+        display:flex;
+        margin-top: 40px;
+        margin-left: -40px;
+        width:40px;
+        height: 37px;
+        font-size: 30px;
+        text-align: center;
+        /*border: #0a0a0a 2px solid;*/
+        border: none;
+        box-shadow: none;
+}
+    #jiahao{
+        display: flex;
+        margin-top: -6px;
+    }
+
+    .sp_video1{
+        margin-left: -400px;
+    }

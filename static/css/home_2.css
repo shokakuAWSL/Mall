@@ -1,0 +1,438 @@
+    .Carousel_map{
+        z-index: 5;
+        position:absolute;
+        display: flex;
+        width: 1050px;
+        height: 500px;
+        margin-left: 420px;
+        margin-top: 100px;
+        /*background-color: #0b98c8;*/
+    }
+    .map_all{
+        position: absolute;
+        z-index: 2;
+        display: flex;
+        width: 650px;
+        height: 500px;
+
+    }
+    .map_left{
+        display: flex;
+        width: 250px;
+        height: 500px;
+        background-color: #69656599;
+    }
+    .Carousel_map .map_left .map-but1{
+        display: flex;
+        width:250px;
+        height: 50px;
+         margin-top: 10px;
+        background-color: transparent;
+        border: none;
+    }
+    .Carousel_map .map_left .map-but2{
+    display: flex;
+    width:250px;
+    height: 50px;
+     margin-top: 10px;
+    background-color: transparent;
+    border: none;
+}
+    .Carousel_map .map_left .map-but3{
+    display: flex;
+    width:250px;
+    height: 50px;
+     margin-top: 10px;
+    background-color: transparent;
+    border: none;
+}
+    .Carousel_map .map_left .map-but4{
+    display: flex;
+    width:250px;
+    height: 50px;
+     margin-top: 10px;
+    background-color: transparent;
+    border: none;
+}
+    .Carousel_map .map_left button a{
+         display: flex;
+         margin-left: 10px;
+         margin-top: 15px;
+         font-size: 18px;
+         color: white;
+     }
+    .Carousel_map .map_left button p{
+         display: flex;
+         margin-left: 120px;
+         margin-top: 17px;
+         font-size: 18px;
+         color: white;
+     }
+    .Carousel_map .map_left .map-but1:hover{
+          background-color: orangered;
+      }
+    .Carousel_map .map_left .map-but2:hover{
+          background-color: orangered;
+      }
+    .Carousel_map .map_left .map-but3:hover{
+          background-color: orangered;
+      }
+    .Carousel_map .map_left .map-but4:hover{
+          background-color: orangered;
+      }
+    .map_right_1{
+          z-index: 5;
+          position: absolute;
+          margin-top: -60px;
+          margin-left: 250px;
+          width: 400px;
+          height:500px ;
+          background-color: white;
+          display: none;
+      }
+    .map_right_2{
+          z-index: 5;
+          position: absolute;
+          margin-top: -120px;
+          margin-left: 250px;
+          width: 400px;
+          height:500px ;
+          background-color: white;
+          display: none;
+      }
+    .map_right_3{
+          z-index: 5;
+          position: absolute;
+          margin-top: -180px;
+          margin-left: 250px;
+          width: 400px;
+          height:500px ;
+          background-color: white;
+          display: none;
+      }
+    .map_right_4{
+          z-index: 5;
+          position: absolute;
+          margin-top: -240px;
+          margin-left: 250px;
+          width: 400px;
+          height:500px ;
+          background-color: white;
+          display: none;
+      }
+    .map_health:hover >.map_right_1{
+          display: block;
+      }
+    .map_live:hover >.map_right_2{
+          display: block;
+      }
+    .map_Power:hover >.map_right_3{
+          display: block;
+      }
+    .map_Going:hover >.map_right_4{
+          display: block;
+      }
+    .sj1{
+        background-color: transparent;
+        margin-top: 18px;
+        outline: none;
+        border: none;
+    }
+    .sj2{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+    .sj3{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+    .sj4{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+    .ts1{
+        background-color: transparent;
+        margin-top: 18px;
+        outline: none;
+        border: none;
+    }
+    .ts2{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+    .ts3{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+    .ts4{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+    .ntk1{
+        background-color: transparent;
+        margin-top: 18px;
+        outline: none;
+        border: none;
+    }
+    .ntk2{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+    .ntk3{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+    .ntk4{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+
+    .router1{
+        background-color: transparent;
+        margin-top: 18px;
+        outline: none;
+        border: none;
+    }
+    .router2{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+    .router3{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+    .router4{
+        background-color: transparent;
+        margin-top: -150px;
+        outline: none;
+        border: none;
+    }
+
+    .health1{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 10px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #health_1{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .health1:hover >#health_1{
+        color: orangered;
+    }
+    .health2{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 50px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #health_2{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .health2:hover >#health_2{
+        color: orangered;
+    }
+    .health3{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 50px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #health_3{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .health3:hover >#health_3{
+        color: orangered;
+    }
+    .air1{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 10px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #air_1{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .air1:hover >#air_1{
+        color: orangered;
+    }
+    .air2{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 50px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #air_2{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .air2:hover >#air_2{
+        color: orangered;
+    }
+    .air3{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 50px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #air_3{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .air3:hover >#air_3{
+        color: orangered;
+    }
+    .icebox1{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 10px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #icebox_1{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .icebox1:hover >#icebox_1{
+        color: orangered;
+    }
+    .icebox2{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 50px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #icebox_2{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .icebox2:hover >#icebox_2{
+        color: orangered;
+    }
+    .icebox3{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 50px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #icebox_3{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .icebox3:hover >#icebox_3{
+        color: orangered;
+    }
+    .Going1{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 10px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #Going_1{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .Going1:hover >#Going_1{
+        color: orangered;
+    }
+    .Going2{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 50px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #Going_2{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .Going2:hover >#Going_2{
+        color: orangered;
+    }
+    .Going3{
+        display: flex;
+        width: 200px;
+        height: 60px;
+        margin-left: 20px;
+        margin-top: 50px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+    #Going_3{
+        color: #030303;
+        margin-left: 20px;
+    }
+    .Going3:hover >#icebox_3{
+        color: orangered;
+    }
+
+

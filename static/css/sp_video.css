@@ -1,0 +1,66 @@
+    .sp_img2{
+        display: flex;
+        margin-top: 500px;
+        margin-left: -700px;
+        width: 700px;
+        height: 500px;
+    }
+    .sp_img2{
+        display: flex;
+        margin-top: 510px;
+        margin-left: -700px;
+        width: 700px;
+        height: 500px;
+    }
+    .sp_img3{
+        display: flex;
+        margin-top: 1020px;
+        margin-left: -700px;
+        width: 700px;
+        height: 500px;
+    }
+    .none_video{
+        display: flex;
+        width: 500px;
+        height: 500px;
+    }
+    #sp_sp{
+        width: 500px;
+        height: 500px;
+    }
+    .sp_xq{
+        display: flex;
+        width: 1500px;
+        height: 2200px;
+        background-color: white;
+    }
+    .sp_video1{
+        height: 500px;
+        width: 500px;
+        margin-top: 50px;
+        margin-left: -500px;
+        background-image: url("../img/暂无视频.png");
+        background-size: cover;
+    }
+    .pl_img{
+        width: 500px;
+        height: 500px;
+        margin-top: 300px;
+        margin-left: 400px;
+        background-image: url("../img/暂无评论.png");
+        background-size: cover;
+    }
+    .bottom1{
+    display: flex;
+    width: 1000px;
+    height: 500px;
+    margin-top: 2250px;
+    margin-left: -850px;
+    }
+    .bottom{
+        margin-top: 2250px;
+        margin-left: -850px;
+    }
+    .sp_video1{
+        margin-left: -400px;
+    }

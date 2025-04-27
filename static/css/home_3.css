@@ -1,0 +1,40 @@
+.map_right{
+    display: flex;
+    width: 850px;
+    height: 500px;
+    margin-left: 250px;
+    background-image: url("../img/img_29.jpg");
+    background-size: 850px 500px;
+}
+#image{
+    width: 850px;
+    height: 500px;
+}
+#map_img{
+    display: flex;
+}
+.map_right_1{
+    background-color: white;
+}
+.map_right_2{
+    background-color: white;
+}
+.map_right_3{
+    background-color: white;
+}
+.map_right_4{
+    background-color: white;
+}
+.user-xx{
+    width: 100px;
+    height: 30px;
+    display: none;
+    border: 1px solid #6e7b8b;
+    background-color: #6e7b8b;
+    margin-left: 1650px;
+    margin-top: 40px;
+}
+.reigs{
+    margin-left: 15px;
+}
+

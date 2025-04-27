@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        {% load static %}
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="{% static 'css/home_3.css' %}">
+    <link rel="stylesheet" href="{% static 'css/gwc_img.css' %}">
+    <link rel="stylesheet" href="{% static 'css/user.css' %}">
+</head>
+<style>
+.cont{
+        background-image: url("../static/img/OIP-C.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+table{
+
+ border-collapse: collapse;
+/*表格的边框合并为一个单一的边框*/
+
+}
+table tr{
+    margin-top: 50px;
+}
+table, table tr th,  table tr td {
+border:1px solid #ccc;
+}
+.gwc_img{
+    width: 50px;
+    height: 50px;
+}
+.zanwu{
+    margin-left: 200px;
+    padding-top: 100px;
+}
+</style>
+<body>
+
+<div class="main">
+    <div class="title">
+        <p>我的购物车</p>
+        <span>早付款早送货</span>
+        <a class="username"  id="username" href="{% url 'home' %}">返回首页</a>
+        <div class="user-xx" id="user">
+         <a class="reigs" href="{% url 'user' %}">更改信息</a>
+        </div>
+    </div>
+    <div class="cont">
+        {% if conts is None %}
+            <h1 class="zanwu">暂无商品，快去逛一下商城选择喜欢的商品吧</h1>
+        {% else %}
+        <table class="gec-tabel">
+            <thead>
+            <tr>
+            <th class="th1"></th>
+            <th class="th1">商品名称</th>
+            <th class="th1">小计</th>
+            <th class="th1">详情</th>
+             <th class="th1">订单号</th>
+            <th class="th1"></th>
+            </thead>
+            <tbody>
+            <tr>
+                {% for i in content %}
+                <td><img src="../static/img/{{i.img}}" class="gwc_img"></td>
+                <td class="td1">{{i.names}}</td>
+                <td class="td1">{{i.Price}}</td>
+                <td class="td1">{{i.spxq}}</td>
+                <td class="td1">{{i.ddh}}</td>
+                <td><a href="{% url 'DEL' i.names %}">取消</a></td>
+            </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <form method="post" action="/gwc/">
+        {% csrf_token %}
+        <button class="gwc-btu" type="submit"  name="js" value="{{num_gwc}}">结算:{{num_gwc}}</button>
+        </form>
+        {% endif %}
+    </div>
+</div>
+</body>
+<script>
+    let username = document.getElementById('username')
+    let reigs = document.getElementById('user')
+    reigs.onmouseleave = function (){
+             reigs.style.display = 'none';
+         }
+    username.onclick = function (){
+        reigs.style.display='block'
+    }
+</script>
+</html>

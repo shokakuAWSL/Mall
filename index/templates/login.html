@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        {% load static %}
+    <meta charset="UTF-8">
+    <title>Title</title>
+        <link rel="stylesheet" href="{% static 'css/bottom.css' %}">
+</head>
+<style>
+    .bottom{
+    margin-top: 800px;
+    margin-left: -800px;
+}
+    .bottom-hr{
+        display: flex;
+        margin-top: 0px;
+    }
+    a{
+        text-decoration: none;
+    }
+    .bottom-text1{
+        margin-left: 300px;
+    }
+    .bottom-text2{
+        margin-left: -110px;
+    }
+    .bottom-text3{
+        margin-left: -100px;
+    }
+    body{
+        background-color: rgba(128,128,128,0.2);
+        display: flex;
+
+    }
+    .bottom{
+    margin-top: 800px;
+    margin-left: -800px;
+}
+    .login-mian{
+        display: flex;
+        margin-left: 600px;
+        margin-top: 200px;
+        width: 400px;
+        height: 560px;
+        background-color: rgba(255,255,255,0.6);
+        box-shadow: 5px 5px 5px 5px  #6e7b8b;
+        border-radius: 10px;
+    }
+    .input-1{
+        margin-left: 100px;
+        margin-top: 30px;
+        width: 200px;
+        height: 30px;
+    }
+    .input-2{
+        margin-left: 100px;
+        margin-top: 5px;
+        width: 200px;
+        height: 30px;
+    }
+    .input-3{
+        margin-left: 100px;
+        margin-top: 5px;
+        width: 100px;
+        height: 30px;
+    }
+    .login-text{
+        margin-left: 150px;
+    }
+    .button1{
+        margin-left: 100px;
+        width: 200px;
+        height: 40px;
+        font-size: 20px;
+        margin-top: 30px;
+        background-color: orangered;
+        opacity: 0.6;
+        border-radius: 5px;
+        border: none;
+    }
+    .button1:hover{
+        opacity: 0.3;
+    }
+    .button2{
+        margin-left: 100px;
+        width: 200px;
+        height: 40px;
+        font-size: 20px;
+        background-color: orangered;
+        opacity: 0.6;
+        border-radius: 5px;
+        border: none;
+        margin-top: 10px;
+    }
+    .button3{
+        display: flex;
+        margin-left: 220px;
+        margin-top: -30px;
+        width: 90px;
+        height: 30px;
+        font-size: 15px;
+        opacity: 0.6;
+        border-radius: 5px;
+        border: none;
+    }
+    .a_res{
+        text-decoration: none;
+    }
+    .button2:hover{
+        opacity: 0.3;
+    }
+    .fg{
+        width: 400px;
+        margin-top: 45px;
+    }
+    .fg1{
+        width: 400px;
+        margin-top: -40px;
+    }
+    .cont{
+        margin-left: 150px;
+    }
+    .xs{
+        margin-left: -250px;
+    }
+</style>
+<body>
+<div class="login-mian">
+    <form action="/login/" method="post">
+        {% csrf_token %}
+    <h1 class="login-text">登录</h1><br>
+        <p class="cont">{{content}}</p><br>
+        <hr class="fg1">
+        <input type="text" placeholder="用户名/手机号"  name="username"  class="input-1"><br>
+        <input type="password" placeholder="密码"  name="password" class="input-2"><br>
+        <input type="text" placeholder="验证码"  name="yzm" class="input-3" id="but-yz">
+        <img src="../static/img/yz_1.jpg" class="button3" id="yz">
+        <br>
+          <hr class="fg">
+        <input type="submit" value="登录" class="button1" id="dld">
+
+          <button class="button2"><a href="{% url 'Sign_in' %}" class="a_res">注册账号</a></button>
+      </form>
+</div>
+<div class="bottom">
+    <div class="bottom-cont">
+        <a href="{%url 'home'%}" class="bottom-text1">首页</a><hr class="bottom-hr">
+        <a href="{%url 'guanyu' %}" class="bottom-text2">关于我们</a><hr class="bottom-hr">
+        <a href="{% url 'fwzx' %}" class="bottom-text3">服务</a>
+        <br>
+        <p class="bottom-title">© 2024 四叶草公司. All rights reserved.</p>
+        <P class="dh">电话:15575163603</P>
+        <p class="yx">邮箱:2719938237@qq.com</p>
+    </div>
+        <p class="xs">仅学习不商用</p>
+</div>
+</body>
+<script type="text/javascript" src="{% static 'js/yzm.js' %}"></script>
+</html>

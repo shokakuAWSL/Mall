@@ -1,0 +1,45 @@
+.zf{
+    display: flex;
+    margin-left: 700px;
+    margin-top: 80px;
+    width: 500px;
+    height: 500px;
+}
+.zf-tj{
+    display: flex;
+    width: 100%;
+    height: 50%;
+    border: 2px #a8a8a8 solid;
+    box-shadow: 5px 5px 5px 5px #a8a8a8 ;
+    /*background-color: orangered;*/
+}
+.fk-mm{
+    margin-top: 50px;
+    margin-left: 160px;
+    width: 130px;
+    height: 30px;
+    font-size: 15px;
+}
+.fh{
+    margin-top: 130px;
+    margin-left: -110px;
+    width: 100px;
+    height: 30px;
+    font-size: 15px;
+    background-color: orangered;
+    border: none;
+    color: blue;
+    border-radius: 5px;
+}
+.tj{
+    margin-top: 170px;
+    margin-left: -100px;
+    width: 100px;
+    height: 30px;
+    font-size: 15px;
+    background-color: orangered;
+    border: none;
+    color: blue;
+    border-radius: 5px;
+}
+.fh
